@@ -1,8 +1,7 @@
 Welcome to the portfolio-public wiki!
 
 Environment Variables configuration:
-DB_HOST=
-
+<p>DB_HOST=</p>
 DB_USER=
 
 DB_PASS=
