@@ -2,7 +2,9 @@ Welcome to the portfolio-public wiki!
 
 Environment Variables configuration:
 DB_HOST=
+
 DB_USER=
+
 DB_PASS=
 DB_SCHEMA=
 NEXTAUTH_URL=
